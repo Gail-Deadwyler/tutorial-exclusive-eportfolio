@@ -18,8 +18,9 @@ NAVIGATION
 */
 
 #personal-logo {
-  height: 50px;
-  width: 50px;
+  height: 32px;
+  width: auto;
+  display: block;
   filter: invert(1);
 }
 

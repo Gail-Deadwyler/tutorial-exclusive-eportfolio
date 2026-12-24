@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="21 27 78 66" width="78" height="66" fill="none">
+  <!-- Monogram "G" (Left Half) -->
+  <path d="M 56 34 
+           C 38 34, 28 45, 28 60 
+           C 28 75, 38 86, 56 86 
+           L 56 62 
+           L 43 62" 
+        stroke="#FFFFFF" 
+        stroke-width="6" 
+        stroke-linecap="round" 
+        stroke-linejoin="round"/>
+
+  <!-- Monogram "D" (Right Half) -->
+  <path d="M 64 34 
+           L 64 86 
+           C 82 86, 92 75, 92 60 
+           C 92 45, 82 34, 64 34 Z" 
+        stroke="#FFFFFF" 
+        stroke-width="6" 
+        stroke-linecap="round" 
+        stroke-linejoin="round"/>
+</svg>
